@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\repository\\repositoriojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\repository\\repositoriojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\views\\menuview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\views\\menuview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\strategy\\retiroensucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\strategy\\retiroensucursal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\strategy\\ienviostrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\strategy\\ienviostrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\strategy\\enviomoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\strategy\\enviomoto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\strategy\\enviocorreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\strategy\\enviocorreo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\repository\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\repository\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\observer\\logisticaobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\observer\\logisticaobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\observer\\iobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\observer\\iobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\observer\\clienteobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\observer\\clienteobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\builder\\pedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\builder\\pedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|c:\\users\\laira\\onedrive\\documentos\\rocio\\programacion ii\\simulacro parcial\\simulacro parcial\\builder\\ipedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B5D7D4-D9E4-4BF0-A00D-918324C5E92B}|Simulacro Parcial\\Simulacro Parcial.csproj|solutionrelative:simulacro parcial\\builder\\ipedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuView.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Views\\MenuView.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Views\\MenuView.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Views\\MenuView.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Views\\MenuView.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:11:38.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:11:27.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Services\\PedidoService.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Services\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Services\\PedidoService.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Services\\PedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:11:16.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositorioJson.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Repository\\RepositorioJson.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Repository\\RepositorioJson.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Repository\\RepositorioJson.cs*",
+              "RelativeToolTip": "Simulacro Parcial\\Repository\\RepositorioJson.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:11:03.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Repository\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Repository\\IRepositorio.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Repository\\IRepositorio.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Repository\\IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:10:53.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LogisticaObservador.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\LogisticaObservador.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Observer\\LogisticaObservador.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\LogisticaObservador.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Observer\\LogisticaObservador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:10:42.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClienteObservador.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\ClienteObservador.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Observer\\ClienteObservador.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\ClienteObservador.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Observer\\ClienteObservador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:10:29.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IObservador.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\IObservador.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Observer\\IObservador.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Observer\\IObservador.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Observer\\IObservador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:10:18.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RetiroEnSucursal.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\RetiroEnSucursal.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Strategy\\RetiroEnSucursal.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\RetiroEnSucursal.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Strategy\\RetiroEnSucursal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:10:01.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnvioCorreo.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\EnvioCorreo.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Strategy\\EnvioCorreo.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\EnvioCorreo.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Strategy\\EnvioCorreo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:09:52.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnvioMoto.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\EnvioMoto.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Strategy\\EnvioMoto.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\EnvioMoto.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Strategy\\EnvioMoto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:09:43.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEnvioStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\IEnvioStrategy.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Strategy\\IEnvioStrategy.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Strategy\\IEnvioStrategy.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Strategy\\IEnvioStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:09:35.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PedidoBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Builder\\PedidoBuilder.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Builder\\PedidoBuilder.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Builder\\PedidoBuilder.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Builder\\PedidoBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:09:17.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPedidoBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Builder\\IPedidoBuilder.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Builder\\IPedidoBuilder.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Builder\\IPedidoBuilder.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Builder\\IPedidoBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:09:08.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Models\\Pedido.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:08:50.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Models\\Producto.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T12:08:43.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Program.cs",
+              "RelativeDocumentMoniker": "Simulacro Parcial\\Program.cs",
+              "ToolTip": "C:\\Users\\laira\\OneDrive\\Documentos\\Rocio\\Programacion II\\Simulacro Parcial\\Simulacro Parcial\\Program.cs",
+              "RelativeToolTip": "Simulacro Parcial\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T23:53:43.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
